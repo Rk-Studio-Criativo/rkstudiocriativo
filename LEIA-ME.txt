@@ -1,0 +1,20 @@
+RK Studio Criativo - Landing Page
+
+COMO EDITAR OS LINKS:
+Abra o arquivo index.html e procure estas partes:
+
+WhatsApp:
+https://wa.me/5596991643806
+
+Instagram:
+https://www.instagram.com/SEUINSTAGRAM
+
+Catálogo:
+https://SEULINKDOCATALOGO.com
+
+Shopee:
+https://shopee.com.br/SEULINK
+
+Depois que publicar no GitHub Pages, gere o QR Code usando o link fixo do site.
+Sempre que mudar Instagram, catálogo ou Shopee, edite o index.html e publique de novo.
+O QR Code continuará o mesmo.
